@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "profile-headshot",
+      "description": "A professional headshot of the user.",
+      "imageUrl": "https://picsum.photos/seed/headshot/512/512",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "project-1",
+      "description": "A preview image for the first project.",
+      "imageUrl": "https://picsum.photos/seed/project1/600/400",
+      "imageHint": "web application"
+    },
+    {
+      "id": "project-2",
+      "description": "A preview image for the second project.",
+      "imageUrl": "https://picsum.photos/seed/project2/600/400",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3",
+      "description": "A preview image for the third project.",
+      "imageUrl": "https://picsum.photos/seed/project3/600/400",
+      "imageHint": "dashboard analytics"
+    },
+    {
+      "id": "project-4",
+      "description": "A preview image for the fourth project.",
+      "imageUrl": "https://picsum.photos/seed/project4/600/400",
+      "imageHint": "ecommerce website"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for the first testimonial provider.",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for the second testimonial provider.",
+      "imageUrl": "https://picsum.photos/seed/avatar2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for the third testimonial provider.",
+      "imageUrl": "https://picsum.photos/seed/avatar3/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
 }
